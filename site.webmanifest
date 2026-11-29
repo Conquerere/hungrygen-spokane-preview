@@ -1,0 +1,15 @@
+{
+  "name": "HungryGen Spokane",
+  "short_name": "HungryGen",
+  "description": "We exist to lead people to encounter God daily.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#2b343b",
+  "lang": "en-US",
+  "icons": [
+    { "src": "assets/img/icons/favicon-192.webp", "sizes": "192x192", "type": "image/webp" },
+    { "src": "assets/img/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

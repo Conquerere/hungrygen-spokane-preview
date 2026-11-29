@@ -628,9 +628,16 @@
 (function () {
   var list = document.querySelector('.subnav__list');
   var active = list && list.querySelector('[aria-current="page"]');
-  if (!active || list.scrollWidth <= list.clientWidth) return;
-  var a = active.getBoundingClientRect(), l = list.getBoundingClientRect();
-  list.scrollLeft += (a.left - l.left) - (l.width - a.width) / 2;
+  if (!active) return;
+  function center() {
+    if (list.scrollWidth <= list.clientWidth) return;
+    var a = active.getBoundingClientRect(), l = list.getBoundingClientRect();
+    list.scrollLeft += (a.left - l.left) - (l.width - a.width) / 2;
+  }
+  center();
+  // Re-center once web fonts finish loading: a first visit can measure with
+  // the fallback font and land a few pixels off the repeat-visit position.
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(center);
 })();
 
 /* t77u: instant filter (pills + keyword search) for FAQ and Connect Groups.
