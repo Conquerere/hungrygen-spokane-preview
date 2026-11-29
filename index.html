@@ -322,11 +322,25 @@
     <section class="hero-fund" aria-labelledby="fund-heading">
       <div class="wrap">
         <div class="hero-fund__card">
-          <p class="eyebrow">Phase One</p>
-          <h2 id="fund-heading">New Building Fund</h2>
-          <p>Help us get our new sanctuary ready for Sunday gatherings.</p>
-          <p class="hero-fund__goal">Phase One goal: $87,000</p>
-          <p class="cta-row"><a class="btn btn-primary" href="/hungrygen-spokane-preview/building/">See the wish list</a></p>
+          <p class="eyebrow">New Building Fund</p>
+          <h2 id="fund-heading">Buy a seat</h2>
+          <p>$30 each. Help fill our new home with 400 chairs.</p>
+          <div class="buy-item" data-item="seat">
+            <div class="buy-item__enhanced" hidden>
+              <div class="buy-item__qty">
+                <button type="button" class="buy-item__step" data-buy-dec aria-label="Remove one seat">−</button>
+                <label class="sr-only" for="buy-seat-qty-home">Number of seats</label>
+                <input class="buy-item__input" id="buy-seat-qty-home" type="number" inputmode="numeric" min="1" max="400" value="1" step="1" autocomplete="off">
+                <button type="button" class="buy-item__step" data-buy-inc aria-label="Add one seat">+</button>
+              </div>
+              <p class="buy-item__total" data-buy-total aria-live="polite">1 seat = $30</p>
+              <p class="cta-row"><a class="btn btn-primary" data-buy-cta href="https://hungrygenspokane.churchcenter.com/giving/to/generosity-sunday?default_amount=30" target="_blank" rel="noopener noreferrer">Buy seats</a></p>
+            </div>
+            <div class="buy-item__fallback">
+              <p class="cta-row"><a class="btn btn-primary" href="https://hungrygenspokane.churchcenter.com/giving/to/generosity-sunday" target="_blank" rel="noopener noreferrer">Buy a seat</a></p>
+            </div>
+          </div>
+          <p class="hero-fund__more"><a href="/hungrygen-spokane-preview/building/">See the full wish list</a></p>
         </div>
       </div>
     </section>
@@ -601,7 +615,7 @@
           <p>Your gift helps us keep bringing the gospel and this church family to more people in Spokane.</p>
           <div class="give-actions give-feature">
             <a class="btn btn-gold" href="https://hungrygenspokane.churchcenter.com/giving/to/generosity-sunday" target="_blank" rel="noopener noreferrer">Give to New Building Fund <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5 3h8v8h-2V6.4L4.7 12.7 3.3 11.3 9.6 5H5V3z"/></svg></a>
-            <a class="btn btn-on-dark" href="/hungrygen-spokane-preview/building/">Phase One Building Needs</a>
+            <a class="btn btn-on-dark" href="/hungrygen-spokane-preview/building/">New Building Fund</a>
           </div>
           <p class="eyebrow-gold" style="margin-top:1.75rem">Everyday giving</p>
           <div class="give-pair" role="group" aria-label="Ways to give">
@@ -774,6 +788,7 @@
 
 
 
+  <script src="/hungrygen-spokane-preview/js/buy-items.js" defer></script>
   <script src="/hungrygen-spokane-preview/js/events.js" defer></script>
   <script src="/hungrygen-spokane-preview/js/main.js" defer></script>
 </body>
