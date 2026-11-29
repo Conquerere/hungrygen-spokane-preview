@@ -622,7 +622,7 @@
       for (var j = 0; j < list.length; j++) {
         if (list[j] < todayKey) continue;
         if (events[i].id === "corporate-night-prayer" && list[j] === "2026-12-25") {
-          return "No Prayer Night Dec 25 – Merry Christmas";
+          return "No Friday Night Prayer Dec 25 – Merry Christmas";
         }
       }
     }

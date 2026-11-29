@@ -18,7 +18,7 @@
     },
     {
       "id": "corporate-night-prayer",
-      "title": "Friday Prayer Night",
+      "title": "Friday Night Prayer",
       "type": "recurring",
       "freq": "weekly",
       "byDay": "FR",
