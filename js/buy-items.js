@@ -10,7 +10,7 @@ window.HG_BUY_ITEMS = window.HG_BUY_ITEMS || [
     id: "seat",
     name: "Seat",
     plural: "seats",
-    unitPrice: 30,
+    unitPrice: 200,
     max: 400,
     givingUrl: "https://hungrygenspokane.churchcenter.com/giving/to/generosity-sunday"
   }
