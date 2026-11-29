@@ -22,8 +22,8 @@
       "type": "recurring",
       "freq": "weekly",
       "byDay": "FR",
-      "startTime": "20:00",
-      "endTime": "22:00",
+      "startTime": "18:00",
+      "endTime": "20:00",
       "location": "1222 S McDonald Rd, Spokane Valley, WA 99216",
       "exceptions": [
         "2026-12-25"
