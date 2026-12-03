@@ -32,6 +32,17 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=115+E+Pacific+Ave+%23209+Spokane+WA+99202"
     },
     {
+      "id": "young-adults-night-2026-12-10",
+      "title": "Young Adults Night",
+      "type": "one-off",
+      "date": "2026-12-10",
+      "startTime": "18:00",
+      "location": "8907 E Woodland Park Dr, Spokane, WA 99217",
+      "description": "Bring a snack to share if you'd like. We'll hang out a bit before getting started.",
+      "list": true,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=8907+E+Woodland+Park+Dr%2C+Spokane%2C+WA+99217"
+    },
+    {
       "id": "spokane-prayerline-2027-01-31",
       "title": "Spokane Prayerline",
       "type": "one-off",
