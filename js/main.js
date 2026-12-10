@@ -201,8 +201,8 @@
   }
 })();
 
-/* Next Sunday 6:00 PM America/Los_Angeles countdown.
-   Wall-clock times are computed with Intl so the target stays 6:00 PM across DST. */
+/* Next Sunday 10:30 AM America/Los_Angeles countdown (Phase 2: Sunday Service moves to 10:30 AM with the 115 E Pacific move).
+   Wall-clock times are computed with Intl so the target stays 10:30 AM across DST. */
 (function () {
   const root = document.querySelector("[data-countdown]");
   if (!root) return;
@@ -270,14 +270,14 @@
     let m = +p.month;
     let d = +p.day;
     const dow = weekdays[p.weekday];
-    let target = zonedLocalToUtc(y, m, d, 18, 0);
+    let target = zonedLocalToUtc(y, m, d, 10, 30);
     if (dow !== 0 || fromMs >= target) {
       const add = dow === 0 ? 7 : 7 - dow;
       const nd = new Date(Date.UTC(y, m - 1, d + add));
       y = nd.getUTCFullYear();
       m = nd.getUTCMonth() + 1;
       d = nd.getUTCDate();
-      target = zonedLocalToUtc(y, m, d, 18, 0);
+      target = zonedLocalToUtc(y, m, d, 10, 30);
     }
     return target;
   }

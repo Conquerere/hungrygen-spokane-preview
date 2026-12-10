@@ -8,7 +8,7 @@
       "type": "recurring",
       "freq": "weekly",
       "byDay": "SU",
-      "startTime": "18:00",
+      "startTime": "10:30",
       "endTime": "21:00",
       "location": "115 E Pacific Ave #209, Spokane, WA 99202",
       "url": "/events/sunday-service/",

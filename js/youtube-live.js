@@ -146,8 +146,8 @@
     if (titleEl) titleEl.textContent = title;
     if (noteEl) {
       noteEl.textContent = live
-        ? "Sunday Service is at 6:00 PM. Watch with us on YouTube."
-        : "Sunday Service is at 6:00 PM. When we go live, this card will open the livestream.";
+        ? "Sunday Service is at 10:30 AM. Watch with us on YouTube."
+        : "Sunday Service is at 10:30 AM. When we go live, this card will open the livestream.";
     }
     if (btn) {
       btn.href = href;
