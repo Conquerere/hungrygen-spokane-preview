@@ -293,6 +293,11 @@
     tz = tz || DEFAULT_TZ;
     var startTime = ev.startTime || "";
     var endTime = hasEndTime(ev.endTime) ? ev.endTime : null;
+    /* Elijah's rule: show an end time only where Church Center lists one.
+       endTimeDates lists those dates; other occurrences show the start only. */
+    if (endTime && Array.isArray(ev.endTimeDates) && ev.endTimeDates.indexOf(ymdKey(date.year, date.month, date.day)) === -1) {
+      endTime = null;
+    }
     return {
       id: ev.id,
       title: ev.title || "",

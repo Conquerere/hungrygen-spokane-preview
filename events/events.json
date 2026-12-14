@@ -23,6 +23,10 @@
       "byDay": "FR",
       "startTime": "18:00",
       "endTime": "20:00",
+      "endTimeDates": [
+        "2026-12-11",
+        "2026-12-18"
+      ],
       "location": "115 E Pacific Ave #209, Spokane, WA 99202",
       "exceptions": [
         "2026-12-18",
